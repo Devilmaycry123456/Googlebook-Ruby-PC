@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="name description">
+  <title id="name">Ruby PC | Googlebook OS lab</title>
+  <desc id="description">A faceted ruby floating over a copper-traced processor. Target hardware: Ryzen 5 8400F and RTX 5070. Vulkan driver: NVK.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="400" rx="19"/></clipPath>
+    <linearGradient id="slate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#161921"/><stop offset=".58" stop-color="#0b1019"/><stop offset="1" stop-color="#100b14"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#eb213e" stop-opacity=".65"/><stop offset=".45" stop-color="#b61735" stop-opacity=".25"/><stop offset="1" stop-color="#8f243d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glint">
+      <stop stop-color="#fff5ce"/><stop offset=".15" stop-color="#ffac85" stop-opacity=".75"/><stop offset="1" stop-color="#ff6353" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="616" y1="0" x2="1200" y2="0">
+      <stop stop-color="#c1593b" stop-opacity="0"/><stop offset=".14" stop-color="#fc885c" stop-opacity=".55"/>
+      <stop offset=".48" stop-color="#ca4f41" stop-opacity=".38"/><stop offset=".82" stop-color="#ff9769" stop-opacity=".65"/><stop offset="1" stop-color="#e86742" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="copper">
+      <stop stop-color="#96382c"/><stop offset=".17" stop-color="#ffbb82"/><stop offset=".34" stop-color="#dc5738"/><stop offset=".48" stop-color="#ff835b"/>
+      <stop offset=".55" stop-color="#ffe2b4"/><stop offset=".75" stop-color="#9d352e"/><stop offset="1" stop-color="#ffb775"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#181c27"/><stop offset=".37" stop-color="#47212a"/><stop offset=".47" stop-color="#321b25"/>
+      <stop offset=".49" stop-color="#783336"/><stop offset=".525" stop-color="#391d2b"/><stop offset=".54" stop-color="#150f1a"/><stop offset="1" stop-color="#1b1e2d"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1=".1" x2=".95" y2=".75">
+      <stop stop-color="#8b4546"/><stop offset=".19" stop-color="#302335"/><stop offset=".5" stop-color="#26161f"/><stop offset=".88" stop-color="#4f1d2c"/><stop offset="1" stop-color="#2e3442"/>
+    </linearGradient>
+    <linearGradient id="silicon" x1="0" y1="0" x2=".78" y2="1">
+      <stop stop-color="#301024"/><stop offset=".57" stop-color="#b91936"/><stop offset="1" stop-color="#431529"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".2" y1=".2" x2=".8" y2="1">
+      <stop stop-color="#fff3cd"/><stop offset=".17" stop-color="#ff7866"/><stop offset=".5" stop-color="#ff1737"/><stop offset="1" stop-color="#880b35"/>
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1=".04" x2=".7" y2="1">
+      <stop stop-color="#ffb493"/><stop offset=".21" stop-color="#ff393c"/><stop offset=".62" stop-color="#b3072c"/><stop offset="1" stop-color="#410b28"/>
+    </linearGradient>
+    <linearGradient id="depth" x1=".8" y1="0" x2=".33" y2="1">
+      <stop stop-color="#470924"/><stop offset=".62" stop-color="#cc022b"/><stop offset="1" stop-color="#ff7c54"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="36" height="36">
+      <circle cx="18" cy="18" r="1.15" fill="#adc3dd" opacity=".13"/>
+    </pattern>
+    <pattern id="die" patternUnits="userSpaceOnUse" width="20" height="10">
+      <path d="M0 5 10 0 20 5 10 10Z" fill="none" stroke="#ffab80" stroke-opacity=".23" stroke-width=".85"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="400" fill="url(#slate)"/>
+  <rect width="1200" height="400" rx="19" fill="url(#grid)"/>
+  <ellipse cx="929" cy="194" rx="380" ry="298" fill="url(#halo)"/>
+
+  <!-- Copper tracks, terminal pads and pin banks -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M713,249 678,266.5 645,266.5 605,286.5 566,286.5M733,259 685,283 652,283 612,303 573,303M753,269 692,299.5 659,299.5 619,319.5 580,319.5M773,279 699,316 666,316 626,336 587,336M793,289 758,306.5 725,306.5 685,326.5 646,326.5M813,299 765,323 765,358 730,375.5 730,415.5M833,309 772,339.5 772,374.5 737,392 737,432M853,319 779,356 779,391 744,408.5 744,448.5M873,329 838,346.5 838,381.5 803,399 803,439M893,339 845,363 845,398 810,415.5 810,455.5M713,203 678,185.5 645,185.5 605,165.5 566,165.5M733,193 685,169 652,169 612,149 573,149M753,183 692,152.5 659,152.5 619,132.5 580,132.5M773,173 699,136 666,136 626,116 587,116M793,163 758,145.5 725,145.5 685,125.5 646,125.5M813,153 765,129 765,94 730,76.5 730,36.5M833,143 772,112.5 772,77.5 737,60 737,20M853,133 779,96 779,61 744,43.5 744,3.5M873,123 838,105.5 838,70.5 803,53 803,13M893,113 845,89 845,54 810,36.5 810,-3.5M1131,249 1166,266.5 1199,266.5 1239,286.5 1278,286.5M1111,259 1159,283 1192,283 1232,303 1271,303M1091,269 1152,299.5 1185,299.5 1225,319.5 1264,319.5M1071,279 1145,316 1178,316 1218,336 1257,336M1051,289 1086,306.5 1119,306.5 1159,326.5 1198,326.5M1031,299 1079,323 1079,358 1114,375.5 1114,415.5M1011,309 1072,339.5 1072,374.5 1107,392 1107,432M991,319 1065,356 1065,391 1100,408.5 1100,448.5M971,329 1006,346.5 1006,381.5 1041,399 1041,439M951,339 999,363 999,398 1034,415.5 1034,455.5M1131,203 1166,185.5 1199,185.5 1239,165.5 1278,165.5M1111,193 1159,169 1192,169 1232,149 1271,149M1091,183 1152,152.5 1185,152.5 1225,132.5 1264,132.5M1071,173 1145,136 1178,136 1218,116 1257,116M1051,163 1086,145.5 1119,145.5 1159,125.5 1198,125.5M1031,153 1079,129 1079,94 1114,76.5 1114,36.5M1011,143 1072,112.5 1072,77.5 1107,60 1107,20M991,133 1065,96 1065,61 1100,43.5 1100,3.5M971,123 1006,105.5 1006,70.5 1041,53 1041,13M951,113 999,89 999,54 1034,36.5 1034,-3.5" stroke="url(#trace)" stroke-width="1.6"/>
+    <path d="M713,249 678,266.5 645,266.5 605,286.5 566,286.5M773,279 699,316 666,316 626,336 587,336M833,309 772,339.5 772,374.5 737,392 737,432M893,339 845,363 845,398 810,415.5 810,455.5M713,203 678,185.5 645,185.5 605,165.5 566,165.5M773,173 699,136 666,136 626,116 587,116M833,143 772,112.5 772,77.5 737,60 737,20M893,113 845,89 845,54 810,36.5 810,-3.5M1131,249 1166,266.5 1199,266.5 1239,286.5 1278,286.5M1071,279 1145,316 1178,316 1218,336 1257,336M1011,309 1072,339.5 1072,374.5 1107,392 1107,432M951,339 999,363 999,398 1034,415.5 1034,455.5M1131,203 1166,185.5 1199,185.5 1239,165.5 1278,165.5M1071,173 1145,136 1178,136 1218,116 1257,116M1011,143 1072,112.5 1072,77.5 1107,60 1107,20M951,113 999,89 999,54 1034,36.5 1034,-3.5" stroke="url(#trace)" stroke-width="3.6"/>
+    <g fill="#241420" stroke="#da795c" stroke-width="1.8"><circle cx="646" cy="326.5" r="3.3"/><circle cx="646" cy="125.5" r="3.3"/></g>
+    <path d="M1128,239.5v10l9,5v4l7,3.5M1117,245v10l9,5v4l7,3.5M1106,250.5v10l9,5v4l7,3.5M1095,256v10l9,5v4l7,3.5M1084,261.5v10l9,5v4l7,3.5M1073,267v10l9,5v4l7,3.5M1062,272.5v10l9,5v4l7,3.5M1051,278v10l9,5v4l7,3.5M1040,283.5v10l9,5v4l7,3.5M1029,289v10l9,5v4l7,3.5M1018,294.5v10l9,5v4l7,3.5M1007,300v10l9,5v4l7,3.5M996,305.5v10l9,5v4l7,3.5M985,311v10l9,5v4l7,3.5M974,316.5v10l9,5v4l7,3.5M963,322v10l9,5v4l7,3.5M952,327.5v10l9,5v4l7,3.5M941,333v10l9,5v4l7,3.5M716,239.5v10l-9,5v4l-7,3.5M727,245v10l-9,5v4l-7,3.5M738,250.5v10l-9,5v4l-7,3.5M749,256v10l-9,5v4l-7,3.5M760,261.5v10l-9,5v4l-7,3.5M771,267v10l-9,5v4l-7,3.5M782,272.5v10l-9,5v4l-7,3.5M793,278v10l-9,5v4l-7,3.5M804,283.5v10l-9,5v4l-7,3.5M815,289v10l-9,5v4l-7,3.5M826,294.5v10l-9,5v4l-7,3.5M837,300v10l-9,5v4l-7,3.5M848,305.5v10l-9,5v4l-7,3.5M859,311v10l-9,5v4l-7,3.5M870,316.5v10l-9,5v4l-7,3.5M881,322v10l-9,5v4l-7,3.5M892,327.5v10l-9,5v4l-7,3.5M903,333v10l-9,5v4l-7,3.5" stroke="#0a0912" stroke-width="8"/>
+    <path d="M1128,239.5v10l9,5v4l7,3.5M1117,245v10l9,5v4l7,3.5M1106,250.5v10l9,5v4l7,3.5M1095,256v10l9,5v4l7,3.5M1084,261.5v10l9,5v4l7,3.5M1073,267v10l9,5v4l7,3.5M1062,272.5v10l9,5v4l7,3.5M1051,278v10l9,5v4l7,3.5M1040,283.5v10l9,5v4l7,3.5M1029,289v10l9,5v4l7,3.5M1018,294.5v10l9,5v4l7,3.5M1007,300v10l9,5v4l7,3.5M996,305.5v10l9,5v4l7,3.5M985,311v10l9,5v4l7,3.5M974,316.5v10l9,5v4l7,3.5M963,322v10l9,5v4l7,3.5M952,327.5v10l9,5v4l7,3.5M941,333v10l9,5v4l7,3.5M716,239.5v10l-9,5v4l-7,3.5M727,245v10l-9,5v4l-7,3.5M738,250.5v10l-9,5v4l-7,3.5M749,256v10l-9,5v4l-7,3.5M760,261.5v10l-9,5v4l-7,3.5M771,267v10l-9,5v4l-7,3.5M782,272.5v10l-9,5v4l-7,3.5M793,278v10l-9,5v4l-7,3.5M804,283.5v10l-9,5v4l-7,3.5M815,289v10l-9,5v4l-7,3.5M826,294.5v10l-9,5v4l-7,3.5M837,300v10l-9,5v4l-7,3.5M848,305.5v10l-9,5v4l-7,3.5M859,311v10l-9,5v4l-7,3.5M870,316.5v10l-9,5v4l-7,3.5M881,322v10l-9,5v4l-7,3.5M892,327.5v10l-9,5v4l-7,3.5M903,333v10l-9,5v4l-7,3.5" stroke="url(#copper)" stroke-width="4.3"/>
+  </g>
+
+  <!-- Layered processor package -->
+  <path d="M688 203 910 92H934L1156 203V237L934 348H910L688 237Z" fill="url(#edge)" stroke="#b25647" stroke-width="1.5"/>
+  <path d="M688 225 910 336H934L1156 225M688 231 910 342H934L1156 231" stroke="url(#copper)" stroke-width="1.6" fill="none"/>
+  <path d="M1128,231.5v9M1117,237v9M1106,242.5v9M1095,248v9M1084,253.5v9M1073,259v9M1062,264.5v9M1051,270v9M1040,275.5v9M1029,281v9M1018,286.5v9M1007,292v9M996,297.5v9M985,303v9M974,308.5v9M963,314v9M952,319.5v9M941,325v9M716,231.5v9M727,237v9M738,242.5v9M749,248v9M760,253.5v9M771,259v9M782,264.5v9M793,270v9M804,275.5v9M815,281v9M826,286.5v9M837,292v9M848,297.5v9M859,303v9M870,308.5v9M881,314v9M892,319.5v9M903,325v9" stroke="url(#copper)" stroke-width="5.4"/>
+  <path d="M688 203 910 92H934L1156 203V215L934 326H910L688 215Z" fill="url(#board)" stroke="url(#copper)" stroke-width="2.8"/>
+  <path d="M1128,211.5l-6,-3M1117,217l-6,-3M1106,222.5l-6,-3M1095,228l-6,-3M1084,233.5l-6,-3M1073,239l-6,-3M1062,244.5l-6,-3M1051,250l-6,-3M1040,255.5l-6,-3M1029,261l-6,-3M1018,266.5l-6,-3M1007,272l-6,-3M996,277.5l-6,-3M985,283l-6,-3M974,288.5l-6,-3M963,294l-6,-3M952,299.5l-6,-3M941,305l-6,-3M716,211.5l6,-3M727,217l6,-3M738,222.5l6,-3M749,228l6,-3M760,233.5l6,-3M771,239l6,-3M782,244.5l6,-3M793,250l6,-3M804,255.5l6,-3M815,261l6,-3M826,266.5l6,-3M837,272l6,-3M848,277.5l6,-3M859,283l6,-3M870,288.5l6,-3M881,294l6,-3M892,299.5l6,-3M903,305l6,-3M1128,186.5l-6,3M1117,181l-6,3M1106,175.5l-6,3M1095,170l-6,3M1084,164.5l-6,3M1073,159l-6,3M1062,153.5l-6,3M1051,148l-6,3M1040,142.5l-6,3M1029,137l-6,3M1018,131.5l-6,3M1007,126l-6,3M996,120.5l-6,3M985,115l-6,3M974,109.5l-6,3M963,104l-6,3M952,98.5l-6,3M941,93l-6,3M716,186.5l6,3M727,181l6,3M738,175.5l6,3M749,170l6,3M760,164.5l6,3M771,159l6,3M782,153.5l6,3M793,148l6,3M804,142.5l6,3M815,137l6,3M826,131.5l6,3M837,126l6,3M848,120.5l6,3M859,115l6,3M870,109.5l6,3M881,104l6,3M892,98.5l6,3M903,93l6,3" stroke="#ffc99e" stroke-width="4.8" opacity=".84"/>
+  <path d="M724 209 922 110 1120 209 922 308Z" fill="#130f1a" stroke="#eb694f" stroke-width="1.7"/>
+  <path d="M742 211 922 121 1102 211V223L922 313 742 223Z" fill="url(#edge)" stroke="url(#copper)" stroke-width="1.3"/>
+  <path d="M742 211 922 121 1102 211 922 301Z" fill="url(#silicon)" stroke="#ff8065" stroke-width="2"/>
+  <path d="M750 211 922 125 1094 211 922 297Z" fill="url(#die)"/>
+  <path d="M780 208 922 137 1064 208 922 279Z" stroke="#ffb396" fill="none" opacity=".6"/>
+  <ellipse cx="922" cy="217" rx="211" ry="99" fill="url(#halo)"/>
+  <ellipse cx="922" cy="248" rx="116" ry="28" fill="url(#glint)"/>
+
+  <!-- Floating, brilliant-cut ruby -->
+  <path d="M792 121 850 68 922 44 994 68 1052 121 1033 162 922 247 811 162Z" fill="url(#ruby)" stroke="#ff9178" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M792 121 850 68 864 100Z" fill="#ff7154"/>
+  <path d="M850 68 922 44 864 100Z" fill="#ffbb87"/>
+  <path d="M864 100 922 44 980 100Z" fill="url(#glass)"/>
+  <path d="M922 44 994 68 980 100Z" fill="#dd0e33"/>
+  <path d="M994 68 1052 121 980 100Z" fill="#ff5260"/>
+  <path d="M792 121 864 100 846 151Z" fill="#ff2338"/>
+  <path d="M864 100 922 133 846 151Z" fill="#ff9e7a"/>
+  <path d="M864 100 980 100 922 133Z" fill="#ff3446"/>
+  <path d="M922 133 980 100 998 151Z" fill="#ff1241"/>
+  <path d="M980 100 1052 121 998 151Z" fill="#a60630"/>
+  <path d="M792 121 846 151 811 162Z" fill="#8d1536"/>
+  <path d="M811 162 846 151 922 247Z" fill="url(#glass)"/>
+  <path d="M846 151 922 133 922 247Z" fill="url(#ruby)"/>
+  <path d="M922 133 998 151 922 247Z" fill="url(#depth)"/>
+  <path d="M998 151 1033 162 922 247Z" fill="#770524"/>
+  <path d="M998 151 1052 121 1033 162Z" fill="#ff3551"/>
+  <path d="M842 77 875 66 905 51 881 84 864 100 819 111Z" fill="#fff6dc" opacity=".26"/>
+  <path d="M850 68 864 100 846 151 922 247 998 151 980 100 994 68M792 121 864 100H980L1052 121 998 151 922 133 846 151 792 121M864 100 922 133 980 100" fill="none" stroke="#ffb59b" stroke-opacity=".52" stroke-width="1.55"/>
+  <path d="M794 119 850 68 920 45M810 116 864 100 904 100M848 152 922 134 974 146" stroke="#fff1cd" stroke-width="2.4" fill="none"/>
+  <circle cx="864" cy="100" r="52" fill="url(#glint)"/>
+  <path d="M864 76 866 98 898 100 866 102 864 124 862 102 831 100 862 98Z" fill="#fff4dd"/>
+
+  </g>
+
+  <!-- Live text, local font fallbacks only -->
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <path d="M67 77 81 69 95 77V93L81 101 67 93Z" fill="none" stroke="#ff735b" stroke-width="3"/>
+    <path d="M72 85 81 80 90 85 81 90Z" fill="#ff9677"/>
+    <text x="114" y="95" font-size="26" font-weight="bold" letter-spacing="3.6" fill="#ffae91">GOOGLEBOOK OS LAB</text>
+    <text x="57" y="233" font-size="128" font-weight="bold" letter-spacing="-6" fill="#f8f6f2">Ruby <tspan fill="#ff564f">PC</tspan></text>
+    <g font-weight="bold" font-size="28">
+      <text x="67" y="321" fill="#eaedf6">Ryzen 5 8400F</text>
+      <path d="M324 296 314 326M528 296 518 326" stroke="#db644e" stroke-width="3.2"/>
+      <text x="342" y="321" fill="#eaedf6">RTX 5070</text>
+      <text x="547" y="321" fill="#eaedf6">NVK</text>
+    </g>
+  </g>
+</svg>
